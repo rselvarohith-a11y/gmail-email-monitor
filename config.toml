@@ -1,0 +1,17 @@
+# Copy this file to config.toml and adjust it. Do not commit config.toml.
+[monitor]
+max_messages_per_run = 25
+# On the first normal run, mark matching messages as seen without alerts.
+# Set false only if you want alerts for the existing unread messages.
+baseline_on_first_run = true
+include_read_messages = false
+
+[ai]
+# [ai]
+provider = "ollama"
+model = "llama3.2"
+ollama_url = "http://localhost:11434/api/chat"
+
+[notifications]
+enabled = true
+title = "Email needs attention"
